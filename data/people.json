@@ -1,0 +1,20 @@
+{
+  "_help": "Google Scholar profiles whose articles are on the page. 'scholar' is the user= value from the profile URL. The department profile (role: department) supplies the header, metrics, chart and co-author list; faculty profiles only add articles. Set include to true/false to add or drop a person. Used by the /update-publications command each semester.",
+  "profiles": [
+    {"name": "UMSL Computer Science", "scholar": "BPZj3soAAAAJ", "role": "department", "include": true},
+    {"name": "Azim Ahmadzadeh",       "scholar": "EFSi5FoAAAAJ", "role": "faculty",    "include": true},
+    {"name": "Badri Adhikari",        "scholar": "5eqPoGIAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Reda Amer",             "scholar": "VZPnXFMAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Sanjiv K. Bhatia",      "scholar": "UI4LfkAAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Uday Chakraborty",      "scholar": "56NA-XUAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Sharlee Climer",        "scholar": "P3P4VU4AAAAJ", "role": "faculty",    "include": false},
+    {"name": "Lav Gupta",             "scholar": "wTulq9QAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Mark Hauschild",        "scholar": "kp143t0AAAAJ", "role": "faculty",    "include": false},
+    {"name": "Wenjie He",             "scholar": "eFf2p4cAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Cezary Janikow",        "scholar": "yd6-Dz8AAAAJ", "role": "faculty",    "include": false},
+    {"name": "Henry Kang",            "scholar": "n7z0HE0AAAAJ", "role": "faculty",    "include": false},
+    {"name": "Sambriddhi Mainali",    "scholar": "e0CXu6sAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Keith W Miller",        "scholar": "egfNDGwAAAAJ", "role": "faculty",    "include": false},
+    {"name": "Abde Mtibaa",           "scholar": "5yxhHYEAAAAJ", "role": "faculty",    "include": false}
+  ]
+}

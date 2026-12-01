@@ -245,6 +245,12 @@ def pub_key(p):
     return m.group(1) if m else "title:" + p.get("title", "").lower()
 
 
+def all_loaded(path):
+    """True if the page's 'Show more' button was disabled (every article loaded)."""
+    m = re.search(r"<button[^>]*\bid=\"gsc_bpf_more\"[^>]*>", Path(path).read_text(encoding="utf-8"))
+    return m is None or "disabled" in m.group(0)
+
+
 def scholar_user(url):
     m = re.search(r"[?&]user=([^&]+)", url or "")
     return m.group(1) if m else None
@@ -284,6 +290,11 @@ def main(args):
         # Only the page of the profile itself (same Scholar user) updates the
         # header, metrics, chart and co-authors; other people's pages (e.g. a
         # faculty member's) just contribute articles.
+        print(f"{Path(f).name}: {prof.get('name', '?')} ({scholar_user(prof.get('scholar_url'))}), "
+              f"{len(new)} articles")
+        if not all_loaded(f):
+            print(f"  WARNING: 'Show more' was still clickable when this page was saved, "
+                  f"so it may be missing articles. Re-save it after loading everything.")
         same_user = not profile.get("scholar_url") or (
             scholar_user(prof.get("scholar_url")) == scholar_user(profile["scholar_url"]))
         if prof.get("name") and same_user:

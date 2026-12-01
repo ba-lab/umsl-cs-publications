@@ -3,12 +3,13 @@
 Publications page for UMSL Computer Science, laid out like a Google Scholar
 profile. `index.html` is plain HTML + CSS (no JavaScript), generated from the
 JSON files in `data/`. The articles come from the department's Scholar
-profile plus any individual faculty pages you import.
+profile plus the faculty profiles listed in `data/people.json`.
 
 ```
 data/profile.json        name, affiliation, interests, citation metrics,
                          citations per year, co-authors
 data/publications.json   one entry per article
+data/people.json         Scholar profiles to include (department + faculty)
 scripts/build.py         data/*.json  ->  the three HTML pages below
 scripts/import_scholar.py  saved Scholar pages  ->  data/*.json
 index.html               sorted by year       (generated, don't edit)
@@ -18,9 +19,21 @@ sort-title.html          sorted by title      (generated, don't edit)
 
 Both scripts use only the Python standard library.
 
-## Updating
+## Updating each semester
 
-**By hand:** edit the JSON, then rebuild:
+In Claude Code, run **`/update-publications`**
+([.claude/skills/update-publications/SKILL.md](.claude/skills/update-publications/SKILL.md)).
+The agent lists the Scholar profiles to save. You save each page into
+`imports/` (Scholar blocks automated downloads, so this step is yours). The
+agent then checks that every page is complete, imports them, rebuilds the
+pages, and reports new and removed articles and changes in the citation
+counts. It doesn't commit unless you ask.
+
+To add or drop a person, edit `data/people.json` (`"include": true/false`).
+
+## Updating by hand
+
+**Editing the data:** edit the JSON, then rebuild:
 
 ```sh
 python scripts/build.py
@@ -44,11 +57,11 @@ order is its own static page, so no JavaScript is needed. Ties keep their order
 in the file. Avatars show the person's initials. To set them yourself, add
 `"initials": "XY"` to the profile or to a co-author.
 
-**From Google Scholar:** save each profile page in your browser
-(Ctrl+S, "Webpage, HTML only"), then run:
+**From Google Scholar** (what `/update-publications` does): save each profile
+page in your browser (Ctrl+S, "Webpage, HTML only") into `imports/`, then run:
 
 ```sh
-python scripts/import_scholar.py "UMSL CS page.html" "Faculty page.html" ...
+python scripts/import_scholar.py --replace imports/dept.html imports/faculty1.html ...
 python scripts/build.py
 ```
 
@@ -67,7 +80,7 @@ same run, because anything not on the given pages is removed. Extra fields you
 added by hand to the remaining entries are kept.
 
 Scholar shows 20 articles at a time, so click "Show more" until the whole list
-is loaded before saving.
+is loaded before saving. The importer warns about any page saved too early.
 
 ## Publishing
 
@@ -80,5 +93,5 @@ site. Only `index.html`, `sort-cited.html` and `sort-title.html` are served
 pages. `data/` and `scripts/` are the sources used to regenerate them.
 `.nojekyll` makes GitHub serve the files as they are.
 
-Don't commit the saved Scholar pages you import from. Delete them after
-running the importer.
+Don't commit the saved Scholar pages you import from. `imports/` is
+gitignored.
