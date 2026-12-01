@@ -1,0 +1,283 @@
+{
+  "name": "UMSL Computer Science",
+  "initials": "CS",
+  "affiliation": "University of Missouri-St. Louis",
+  "verified_email_domain": "umsl.edu",
+  "homepage": "https://www.umsl.edu/cs/",
+  "interests": [
+    "Evolutionary Computation",
+    "Computer Graphics and Image Manipulations",
+    "Networking and Communications",
+    "Biological Data",
+    "Deep Learning"
+  ],
+  "scholar_url": "https://scholar.google.com/citations?user=BPZj3soAAAAJ&hl=en",
+  "metrics": {
+    "since_label": "Since 2021",
+    "rows": [
+      {
+        "label": "Citations",
+        "all": 45709,
+        "since": 10861
+      },
+      {
+        "label": "h-index",
+        "all": 95,
+        "since": 48
+      },
+      {
+        "label": "i10-index",
+        "all": 448,
+        "since": 210
+      }
+    ]
+  },
+  "citations_per_year": [
+    {
+      "year": 1993,
+      "citations": 161
+    },
+    {
+      "year": 1994,
+      "citations": 222
+    },
+    {
+      "year": 1995,
+      "citations": 281
+    },
+    {
+      "year": 1996,
+      "citations": 360
+    },
+    {
+      "year": 1997,
+      "citations": 396
+    },
+    {
+      "year": 1998,
+      "citations": 359
+    },
+    {
+      "year": 1999,
+      "citations": 354
+    },
+    {
+      "year": 2000,
+      "citations": 425
+    },
+    {
+      "year": 2001,
+      "citations": 489
+    },
+    {
+      "year": 2002,
+      "citations": 645
+    },
+    {
+      "year": 2003,
+      "citations": 721
+    },
+    {
+      "year": 2004,
+      "citations": 970
+    },
+    {
+      "year": 2005,
+      "citations": 1136
+    },
+    {
+      "year": 2006,
+      "citations": 1305
+    },
+    {
+      "year": 2007,
+      "citations": 1433
+    },
+    {
+      "year": 2008,
+      "citations": 1397
+    },
+    {
+      "year": 2009,
+      "citations": 1669
+    },
+    {
+      "year": 2010,
+      "citations": 1875
+    },
+    {
+      "year": 2011,
+      "citations": 2052
+    },
+    {
+      "year": 2012,
+      "citations": 2139
+    },
+    {
+      "year": 2013,
+      "citations": 2015
+    },
+    {
+      "year": 2014,
+      "citations": 1813
+    },
+    {
+      "year": 2015,
+      "citations": 1850
+    },
+    {
+      "year": 2016,
+      "citations": 1897
+    },
+    {
+      "year": 2017,
+      "citations": 1879
+    },
+    {
+      "year": 2018,
+      "citations": 1841
+    },
+    {
+      "year": 2019,
+      "citations": 1946
+    },
+    {
+      "year": 2020,
+      "citations": 1943
+    },
+    {
+      "year": 2021,
+      "citations": 2064
+    },
+    {
+      "year": 2022,
+      "citations": 2087
+    },
+    {
+      "year": 2023,
+      "citations": 1932
+    },
+    {
+      "year": 2024,
+      "citations": 1807
+    },
+    {
+      "year": 2025,
+      "citations": 1718
+    },
+    {
+      "year": 2026,
+      "citations": 1248
+    }
+  ],
+  "coauthors": [
+    {
+      "name": "Keith W Miller",
+      "affiliation": "University of Missouri - St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=egfNDGwAAAAJ&hl=en"
+    },
+    {
+      "name": "Martin Pelikan",
+      "affiliation": "Researcher, Apple",
+      "email": "Verified email at martinpelikan.net",
+      "url": "https://scholar.google.com/citations?user=f59x6y4AAAAJ&hl=en"
+    },
+    {
+      "name": "Uday Chakraborty",
+      "affiliation": "Professor, University of Missouri St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=56NA-XUAAAAJ&hl=en"
+    },
+    {
+      "name": "Cezary Janikow",
+      "affiliation": "Computer Science, University of Missouri - St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=yd6-Dz8AAAAJ&hl=en"
+    },
+    {
+      "name": "Sanjiv K. Bhatia",
+      "affiliation": "Computer Science, University of Missouri -- St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=UI4LfkAAAAAJ&hl=en"
+    },
+    {
+      "name": "Badri Adhikari",
+      "affiliation": "University of Missouri-St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=5eqPoGIAAAAJ&hl=en"
+    },
+    {
+      "name": "Wenjie He",
+      "affiliation": "Associate Professor, University of Missouri -St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=eFf2p4cAAAAJ&hl=en"
+    },
+    {
+      "name": "Sharlee Climer",
+      "affiliation": "Associate Professor of Computer Science, University of Missouri",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=P3P4VU4AAAAJ&hl=en"
+    },
+    {
+      "name": "Henry Kang",
+      "affiliation": "University of Missouri - St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=n7z0HE0AAAAJ&hl=en"
+    },
+    {
+      "name": "Mark Hauschild",
+      "affiliation": "Professor, University of Missouri--St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=kp143t0AAAAJ&hl=en"
+    },
+    {
+      "name": "Naresh Kshetri, PhD",
+      "affiliation": "Rochester Institute of Technology",
+      "email": "Verified email at ieee.org",
+      "url": "https://scholar.google.com/citations?user=EIVOR8EAAAAJ&hl=en"
+    },
+    {
+      "name": "Abde Mtibaa",
+      "affiliation": "Associate Professor",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=5yxhHYEAAAAJ&hl=en"
+    },
+    {
+      "name": "Lav Gupta",
+      "affiliation": "University of Missouri - St. Louis",
+      "email": "Verified email at umsystem.edu",
+      "url": "https://scholar.google.com/citations?user=wTulq9QAAAAJ&hl=en"
+    },
+    {
+      "name": "Ankit Chaudhary",
+      "affiliation": "Professor of Computer Engineering",
+      "email": "Verified email at missouri.edu",
+      "url": "https://scholar.google.com/citations?user=MXqqA_AAAAAJ&hl=en"
+    },
+    {
+      "name": "Jianli Pan",
+      "affiliation": "Associate Professor, George Mason University",
+      "email": "Verified email at gmu.edu",
+      "url": "https://scholar.google.com/citations?user=l9QQeHgAAAAJ&hl=en"
+    },
+    {
+      "name": "Sambriddhi Mainali",
+      "affiliation": "University of Missouri at St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=e0CXu6sAAAAJ&hl=en"
+    },
+    {
+      "name": "Reda Amer",
+      "affiliation": "University of Missouri- St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=VZPnXFMAAAAJ&hl=en"
+    },
+    {
+      "name": "Azim Ahmadzadeh",
+      "affiliation": "Assistant Professor, Department of Computer Science, University of Missouri-St. Louis",
+      "email": "Verified email at umsl.edu",
+      "url": "https://scholar.google.com/citations?user=EFSi5FoAAAAJ&hl=en"
+    }
+  ]
+}
