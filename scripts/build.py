@@ -50,6 +50,12 @@ def initials(name):
     return (words[0][0] + words[-1][0]).upper()
 
 
+def sort_name(name):
+    """Sort key: last name, then the full name ('Naresh Kshetri, PhD' -> 'kshetri')."""
+    words = [w for w in name.replace(",", " ").split() if w.lower() not in TITLES]
+    return ((words[-1] if words else name).casefold(), name.casefold())
+
+
 def color(name):
     h = int(hashlib.md5(name.encode("utf-8")).hexdigest(), 16)
     return PALETTE[h % len(PALETTE)]
@@ -179,7 +185,7 @@ def render_chart(data):
 
 def render_coauthors(p):
     items = []
-    for c in p.get("coauthors") or []:
+    for c in sorted(p.get("coauthors") or [], key=lambda c: sort_name(c["name"])):
         items.append(f"""
           <li>
             {avatar(c["name"], "avatar-sm", c.get("initials"))}
